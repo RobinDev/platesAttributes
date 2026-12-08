@@ -2,14 +2,14 @@
 
 namespace rOpenDev\PlatesExtension\Test;
 
-class AttributesTest extends \PHPUnit_Framework_TestCase
+class AttributesTest extends \PHPUnit\Framework\TestCase
 {
     /** @var \League\Plates\Engine */
     protected $tmpl;
     /** @var \rOpenDev\PlatesExtension\Attributes */
     protected $attributes;
 
-    public function __construct()
+    protected function setUp(): void
     {
         $this->attributes = new \rOpenDev\PlatesExtension\Attributes();
 
